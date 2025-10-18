@@ -1,0 +1,674 @@
+[
+  {
+    "text": "El Proyecto a su cargo tiene gran éxito",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Vigilo de cerca el trabajo de cada uno",
+        "score": 1
+      },
+      {
+        "text": "b.Todos le dedican mucho tiempo y energía",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Se reconcilia con su pareja / amigo (a) después de pelearse",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. La (lo) perdoné)",
+        "score": 0
+      },
+      {
+        "text": "b. Casi siempre me perdona",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Se perdió cuando iba en auto a casa de un amigo",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. Me equivoqué en una esquina",
+        "score": 1
+      },
+      {
+        "text": "b. Mi amigo me dio mal la dirección",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Su pareja le sorprende con un regalo",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Es que le aumentaron el sueldo",
+        "score": 0
+      },
+      {
+        "text": "b. La (lo) llevé a una cena muy especial anoche",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Olvidó que era el día del cumpleaños de ella (él)",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. No soy bueno/a para recordar fechas",
+        "score": 1
+      },
+      {
+        "text": "b. Había otras cosas que me preocupaban",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Un admirador(a) secreto le mandó un regalo",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Le resulto atractiva/o",
+        "score": 0
+      },
+      {
+        "text": "b. Caigo simpática/o a todos",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Presenta su candidatura a un cargo y gana",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Dediqué mucho tiempo y energía a la campaña",
+        "score": 0
+      },
+      {
+        "text": "b. Trabajo intensamente en lo que hago",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "No cumplió a un compromiso muy importante",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. A veces me falla la memoria",
+        "score": 1
+      },
+      {
+        "text": "b. A veces olvido consultar mi agenda",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Postuló a un cargo y no ganó",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. No trabajé lo suficiente en la campaña",
+        "score": 1
+      },
+      {
+        "text": "b. El que ganó conocía más gente",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Va a una cena como invitado(a)",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Estuve particularmente simpático(a) esa noche",
+        "score": 0
+      },
+      {
+        "text": "b. Soy un invitado(a) con quien siempre se está a gusto",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Impide un asalto llamando a la policía",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Un ruido extraño me llamó la atención",
+        "score": 0
+      },
+      {
+        "text": "b. Estaba particularmente alerta",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Su salud ha sido excelente todo el año",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Me expuse poco, evité a los enfermos",
+        "score": 0
+      },
+      {
+        "text": "b. Me alimenté siempre bien y descansé lo necesario",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Le debe una multa a la biblioteca porque no devolvió un libro a tiempo",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. Cuando me interesa mucho la lectura suelo olvidarme qué día es hoy",
+        "score": 1
+      },
+      {
+        "text": "b. Estuve tan ocupado escribiendo un informe que olvidé devolver el libro",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Ganó mucho dinero en acciones",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Mi corredor de bolsa decidió comprar acciones nuevas",
+        "score": 0
+      },
+      {
+        "text": "b. Mi corredor de bolsa es buenísimo",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Ganó un concurso artístico",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Me sentía insuperable",
+        "score": 0
+      },
+      {
+        "text": "b. Me entrené muchísimo",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Le fue mal en un examen importante",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. No me sentía tan brillante como otros días",
+        "score": 1
+      },
+      {
+        "text": "b. No me había preparado bien",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Preparó una comida especial y apenas la probaron",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. No cociné del todo bien",
+        "score": 1
+      },
+      {
+        "text": "b. Lo preparé todo muy deprisa",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Perdió una prueba deportiva a pesar de haberse preparado por mucho tiempo",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. No tengo grandes condiciones como atleta",
+        "score": 1
+      },
+      {
+        "text": "b. No sirvo para ese deporte",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Anoche se quedó sin combustible en una calle oscura",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. No miré el indicador de combustible",
+        "score": 1
+      },
+      {
+        "text": "b. El indicador de combustible estaba roto",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Perdió la paciencia discutiendo con un amigo",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. Siempre está sermoneándome",
+        "score": 1
+      },
+      {
+        "text": "b. Él (ella) estaba de mal humor",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Lo multan por no haber entregado la declaración de renta a tiempo",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. Siempre lo he hecho en el plazo",
+        "score": 1
+      },
+      {
+        "text": "b. Estaba con flojera para hacerlo",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Él (ella) le rechazó una invitación para salir",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. Ese día me sentía muy mal",
+        "score": 1
+      },
+      {
+        "text": "b. Estuve muy tímido(a) cuando se lo pedí",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "El animador lo invita a subir al escenario ",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Estaba sentado en el mejor lugar",
+        "score": 0
+      },
+      {
+        "text": "b. Yo era quien daba más muestras de entusiasmo",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Le invitan a bailar una canción tras otra",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Voy mucho a fiestas",
+        "score": 1
+      },
+      {
+        "text": "b. Esa noche estaba radiante",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Le compra un regalo a él (ella) no le gusta",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. No tengo mucha idea para elegir regalos",
+        "score": 1
+      },
+      {
+        "text": "b. Él (ella) tiene gustos muy exquisitos",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Le fue muy bien en una entrevista de trabajo",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Siempre he tenido mucha confianza en mí mismo",
+        "score": 0
+      },
+      {
+        "text": "b. Estuve hábil en las respuestas",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Cuenta un chiste y todos se ríen",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. El chiste era buenísimo",
+        "score": 0
+      },
+      {
+        "text": "b. Supe darle el énfasis adecuado",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Su jefe le da poco tiempo para terminar un trabajo, pero de todos modos usted cumple",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Soy bueno en mi trabajo",
+        "score": 0
+      },
+      {
+        "text": "b. Soy una persona eficiente",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Se ha sentido particularmente cansado estos días",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. Nunca tengo ocasión de descansar",
+        "score": 1
+      },
+      {
+        "text": "b. He tenido mucho más trabajo que de costumbre",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Invita a alguien a bailar y lo rechazan",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. No bailo muy bien",
+        "score": 1
+      },
+      {
+        "text": "b. A él (ella) no le gusta bailar",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Salva a una persona que se estaba ahogando",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Conozco una técnica para evitar que alguien se ahogue al atragantarse",
+        "score": 0
+      },
+      {
+        "text": "b. Sé como proceder en situaciones críticas",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Su pareja desea interrumpir su relación aunque sea unos días",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. Soy demasiado egocéntrico",
+        "score": 1
+      },
+      {
+        "text": "b. No le dedico el tiempo necesario",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Un amigo dice algo que hiere sus sentimientos",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. Siempre dice lo que piensa sin tener en cuenta a los que están cerca",
+        "score": 1
+      },
+      {
+        "text": "b. Mi amigo estaba de mal humor y habló de mí para desahogarse",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Su jefe le pide consejo",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Soy un experto en el área en que quería asesorarse",
+        "score": 0
+      },
+      {
+        "text": "b. Sé aconsejar bien",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Un amigo le agradece su compañía en un mal momento",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Me encanta prestar ayuda en esos casos",
+        "score": 0
+      },
+      {
+        "text": "b. Me preocupo por la gente",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Lo pasó maravillosamente en una reunión",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Todos eran muy simpáticos",
+        "score": 0
+      },
+      {
+        "text": "b. Estuve muy simpático",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Su médico le dice que está muy sano",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Hago ejercicio con frecuencia",
+        "score": 0
+      },
+      {
+        "text": "b. Procuro estar muy sano",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Su pareja le invita a pasar un romántico fin de semana",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Él (ella) necesita salir unos días",
+        "score": 0
+      },
+      {
+        "text": "b. A usted le gusta viajar",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Su médico le ha dicho que tiene un exceso de azúcar",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. No presto mucha atención a mi dieta",
+        "score": 1
+      },
+      {
+        "text": "b. Es inevitable ingerir azúcar, está en todas partes",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Le piden que lidere un proyecto importante",
+    "dimension": "PmG",
+    "options": [
+      {
+        "text": "a. Acabo de dirigir un proyecto parecido",
+        "score": 0
+      },
+      {
+        "text": "b. Soy un buen director de equipos",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Usted y su pareja han estado discutiendo mucho",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. Últimamente yo estaba de mal humor y me sentía presionado",
+        "score": 1
+      },
+      {
+        "text": "b. Él (ella) ha estado muy hostil",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Se cae mucho cuando esquía",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. Esquiar no es fácil",
+        "score": 1
+      },
+      {
+        "text": "b. La nieve estaba muy resbaladiza",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Ha ganado usted un premio en la empresa",
+    "dimension": "PvG",
+    "options": [
+      {
+        "text": "a. Resolví un problema importante",
+        "score": 0
+      },
+      {
+        "text": "b. Yo era el mejor empleado",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Sus acciones están más bajas que nunca",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. No sabía mucho del mercado",
+        "score": 1
+      },
+      {
+        "text": "b. Elegí muy mal las acciones",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Ganó la lotería",
+    "dimension": "PsG",
+    "options": [
+      {
+        "text": "a. Fue pura casualidad",
+        "score": 0
+      },
+      {
+        "text": "b. Elegí el número acertado",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "text": "Aumentó de peso en las vacaciones y ahora no puede volver a su peso anterior",
+    "dimension": "PmB",
+    "options": [
+      {
+        "text": "a. A la larga las dietas no sirven",
+        "score": 1
+      },
+      {
+        "text": "b. La dieta que intenté no me dio resultados",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "Está en el hospital y vienen pocos a visitarlo",
+    "dimension": "PsB",
+    "options": [
+      {
+        "text": "a. Soy muy irritable cuando estoy enfermo",
+        "score": 1
+      },
+      {
+        "text": "b. Mis amigos no se preocupan de este tipo de situaciones",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "text": "No le aceptaron su tarjeta de crédito para pagar en un negocio",
+    "dimension": "PvB",
+    "options": [
+      {
+        "text": "a. Suelo sobrevalorar cuánto dinero tengo disponible",
+        "score": 1
+      },
+      {
+        "text": "b. Suelo olvidarme de pagar la cuota",
+        "score": 0
+      }
+    ]
+  }
+]
